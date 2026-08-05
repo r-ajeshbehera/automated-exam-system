@@ -1,0 +1,5 @@
+# Uploaded profile photos are served from this directory. Block script
+# execution here so a maliciously-named upload can never run as PHP.
+<FilesMatch "\.(php|phtml|php3|php4|php5|phar)$">
+    Require all denied
+</FilesMatch>
